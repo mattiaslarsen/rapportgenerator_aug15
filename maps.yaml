@@ -1,0 +1,18 @@
+moduler:
+  input:
+    syfte: "Låter användaren fylla i fält manuellt via ett Streamlit-gränssnitt."
+    output: "JSON enligt vår Pydantic-modell."
+
+  llm_helper:
+    syfte: "Fritext-tolkning med LLM som omvandlar till fält."
+    output: "JSON enligt samma modell."
+
+  pdf_generator:
+    syfte: "Skapar rapport som PDF via Word-mall."
+    output: "PDF-fil med korrekt layout."
+
+pydantic_modell:
+  beskrivning: "Gemensam Pydantic-modell för alla fält och struktur."
+
+word_mall:
+  beskrivning: "Designmall i Word-format – placeras manuellt i 'rapportgenerering/'."
